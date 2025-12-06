@@ -1,4 +1,4 @@
-        h1 { font-size: 2.5rem; margin-bottom: 1rem; color: var(--success); } 
+.        h1 { font-size: 2.5rem; margin-bottom: 1rem; color: var(--success); } 
         .details { background: #f1f5f9; border-radius: 15px; padding: 2rem; margin: 2rem 0; text-align: left; } 
         [data-theme="dark"] .details { background: #334155; } 
         .detail-row { display: flex; justify-content: space-between; padding: 0.8rem 0; border-bottom: 1px solid #e2e8f0; } 
